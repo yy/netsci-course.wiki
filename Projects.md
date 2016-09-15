@@ -1,3 +1,19 @@
+# Types of projects
+
+You can choose roughly three types of projects. They can be mixed too; for instance your development-focused project may contain replication of original results, or your replication study can become a research project that grow out of it. 
+
+## Research-focused projects
+
+The first type is research project, conducting a research project that starts from research questions (and datasets). You can start either by exploring a rich dataset or by formulating hypotheses. 
+
+## Development-focused projects
+
+The second type focuses on development of tools. You can either develop a method or pick an existing method that does not have good implementation, then develop a good implementation that people can apply to their problems. 
+
+## Replication-focused projects
+
+The third is about replicating someone else's research paper, which is not only a good practice of "research process" but also can be a good contribution to the community. 
+
 # Deliverables
 
 ## Proposal (by 9/23)
@@ -49,7 +65,3 @@ Also don't be limited by these requirements. Add sections as necessary.
 ## Final presentation (12/12)
 
 Same format, but 10 minutes per team.
-
-## Final report (12/12)
-
-Prepare two documents/notebook/webpage. One is the **final product**, such as your visualization tool, Jupyter notebooks, and your data-driven research article with visualizations. The other is **'process book'**, which shows how you have reached the final product by showing sketches, rationales about choosing a particular method over other alternatives, and failed attempts in the process.
