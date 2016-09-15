@@ -2,17 +2,23 @@
 
 You can choose roughly three types of projects. They can be mixed too; for instance your development-focused project may contain replication of original results, or your replication study can become a research project that grow out of it. 
 
-## Research-focused projects
+## Data-driven projects
 
-The first type is research project, conducting a research project that starts from research questions (and datasets). You can start either by exploring a rich dataset or by formulating hypotheses. 
+Find an interesting novel network dataset (you can even create one), analyze it with all kinds of available analytical tools and algorithms to gain insights about the system. Finding a good system or network as well as identifying interesting research questions are the keys. 
 
-## Development-focused projects
+## Method-driven projects
+
+You can develop new network analysis methods! You may define new metrics to measure centrality of nodes, ones that extract backbone of a network, new community detection methods, and so on. You want to research existing literature and good evaluation will be needed. 
 
 The second type focuses on development of tools. You can either develop a method or pick an existing method that does not have good implementation, then develop a good implementation that people can apply to their problems. 
 
 ## Replication-focused projects
 
-The third is about replicating someone else's research paper, which is not only a good practice of "research process" but also can be a good contribution to the community. 
+The third is about replicating someone else's research paper. Replication is one of the best ways to learn research processes! Also it is a good service to the whole community. You pick a paper and replicate the results of the paper. Download the original dataset and follow the analysis of the paper. You can publish the replication code online. 
+
+## And many others
+
+sky's the limit. :) Discuss your crazy ideas with us!
 
 # Deliverables
 
