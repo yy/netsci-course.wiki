@@ -71,3 +71,18 @@ Also don't be limited by these requirements. Add sections as necessary.
 ## Final presentation (12/12)
 
 Same format, but 10 minutes per team.
+
+## Final project report
+
+A document that contains (see the rubric for more information)
+
+- Motivation (why is it interesting? why should we care?)
+- Review of related work.
+- Hypothesis, research questions, etc. 
+- Process (failed experiments, why certain method did not work and others did, and so on)
+- Results
+- Insights and Discussion: insights that you got
+- Conclusion and Future work
+- References
+
+Several Jupyter notebook can accompany the report. They should not be a list of code blocks and results, it is supposed to be a full report that contains detailed introduction, explanation, and discussion. 
