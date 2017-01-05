@@ -1,24 +1,12 @@
 # Types of projects
 
-You can choose from the following three types of projects (or any combination).
+There are roughly three types of projects (any combination of them also works).
 
-## Data-driven projects
+- Data-driven projects: Find or create an interesting network dataset and analyze it with available tools.
+- Method-driven projects: Develop and implement a new metric or method!
+- Replication projects: replicate an existing paper. Replication is one of the best ways to learn research processes and also a good service to the research community, especially if you share your implementation.
 
-Find an interesting novel network dataset (you can even create one), analyze it with all kinds of available analytical tools and algorithms to gain insights about the system. Finding a good system or network as well as identifying interesting research questions are the keys. 
-
-## Method-driven projects
-
-You can develop new network analysis methods! You may define new metrics to measure centrality of nodes, ones that extract backbone of a network, new community detection methods, and so on. You want to research existing literature and good evaluation will be needed. 
-
-The second type focuses on development of tools. You can either develop a method or pick an existing method that does not have good implementation, then develop a good implementation that people can apply to their problems. 
-
-## Replication-focused projects
-
-The third is about replicating someone else's research paper. Replication is one of the best ways to learn research processes! Also it is a good service to the whole community. You pick a paper and replicate the results of the paper. Download the original dataset and follow the analysis of the paper. You can publish the replication code online. 
-
-## And many others
-
-sky's the limit. :) Discuss your crazy ideas with us!
+Discuss your crazy ideas with us!
 
 Also, it happened before that an actual paper came out as a result of a class project, and it certainly can happen in the future. :) Here are some papers that had been started in this class:
 
