@@ -1,6 +1,6 @@
 # Types of projects
 
-You can choose roughly three types of projects. They can be mixed too; for instance your development-focused project may contain replication of original results, or your replication study can become a research project that grow out of it. 
+You can choose from the following three types of projects (or any combination).
 
 ## Data-driven projects
 
