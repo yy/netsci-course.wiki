@@ -20,43 +20,44 @@ The third is about replicating someone else's research paper. Replication is one
 
 sky's the limit. :) Discuss your crazy ideas with us!
 
+Also, it happened before that an actual paper came out as a result of a class project, and it certainly can happen in the future. :) Here are some papers that had been started in this class:
+
+- A. Seal, Y.-Y. Ahn, and D. J. Wild, Optimizing drug-target interaction prediction based on random walk on heterogeneous networks, Journal of Cheminformatics 7, 40 (2015) - http://yongyeol.com/2015/09/04/paper-drug-target.html
+- L. Weng, F. Menczer, and Y.-Y. Ahn, Predicting Successful Memes using Network and Community Structure, ICWSM’14 - http://yongyeol.com/2014/03/26/paper-successful-memes.html
+- L. Weng, F. Menczer, and Y.-Y. Ahn, Virality Prediction and Community Structure in Social Networks, Scientific Reports 3, 2522 (2013) - http://yongyeol.com/2013/08/28/paper-virality-prediction.html
+
 # Deliverables
 
-## Proposal (by 9/23)
+## Proposal (by 2/10)
 
-A one or two page document (it can be a Jupyter notebook) that contains:
+A one or two page document with: 
 
-- **Project title**
-- **Team members**
-- **Abstract**: a brief summary of what your project is about
-- **Introduction**: why your project is important or interesting? why should we care?
-- **Background and related work**: existing work that uses similar or relevant datasets or techniques that you envision to use.  
-- **Research questions and working hypotheses**: what do you want to know about the topic? What do you expect to see?
-
-## Proposal presentation (9/30)
-
-Create a video of your presentation (can be just a slide deck if you cannot record the presentation) that includes the following elements:
-
-- Motivation (why is it interesting? why should we care?)
-- Relevant existing work.
-- Hypothesis and research questions: what do you want to know about the topic? What do you expect to see?
-- Your approach and plan: Potential data sources, candidate methods to develop or apply.
-
-## Final presentation (12/12)
-
-Same format, but 10 minutes per team.
-
-## Final project report
-
-A document that contains (see the rubric for more information)
-
-- Motivation (why is it interesting? why should we care?)
-- Review of related work.
-- Hypothesis, research questions, etc. 
-- Process (failed experiments, why certain method did not work and others did, and so on)
-- Results
-- Insights and Discussion: insights that you got
-- Conclusion and Future work
+- Title
+- Team members (authors)
+- Abstract: a brief summary of what your project is about
+- Introduction: why your project is important or interesting? why should we care? What has been done? What are your questions and hypotheses? 
+- Data or methods: what are the candidate datasets or methods?
 - References
 
-Several Jupyter notebook can accompany the report. They should not be a list of code blocks and results, it is supposed to be a full report that contains detailed introduction, explanation, and discussion. 
+## Proposal presentation (2/17)
+
+Create a 5-minute video that effectively explains your proposal (be creative!). Convince viewers why it is interesting or important, and why it is feasible. Upload it on YouTube (you can set up as "unlisted" or "public") and share it on both Canvas and Slack. 
+
+## Final presentation (4/26)
+
+Same as the proposal presentation, but 10 minutes. 
+
+## Final paper (5/1)
+
+A good structure: 
+
+- Abstract
+- Introduction
+  - Motivation and review 
+  - Hypothesis, research questions, etc. 
+- Methods
+- Results
+- Discussion
+- Conclusion
+- References
+- (Optional) Appendix
