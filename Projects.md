@@ -33,7 +33,7 @@ Create a 5-minute video that effectively explains your proposal (be creative!). 
 
 ## Final presentation (4/26)
 
-Same as the proposal presentation, but 10 minutes. 
+Create a 10-minute video that effectively show your results. Of course start from why it is an interesting problem to solve and overview existing work too. 
 
 ## Final paper (5/1)
 
