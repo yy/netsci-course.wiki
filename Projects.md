@@ -16,7 +16,7 @@ Also, it happened before that an actual paper came out as a result of a class pr
 
 # Deliverables
 
-## Proposal (by 2/10)
+## Proposal (by 2/17)
 
 A one or two page document with: 
 
@@ -27,7 +27,7 @@ A one or two page document with:
 - Data or methods: what are the candidate datasets or methods?
 - References
 
-## Proposal presentation (2/17)
+## Proposal presentation (2/24)
 
 Create a 5-minute video that effectively explains your proposal (be creative!). Convince viewers why it is interesting or important, and why it is feasible. Upload it on YouTube (you can set up as "unlisted" or "public") and share it on both Canvas and Slack. 
 
