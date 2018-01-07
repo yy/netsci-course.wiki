@@ -8,4 +8,9 @@ See [YYiki: Network analysis libraries](http://yyahnwiki.appspot.com/Network_ana
 
 # Books
 
-# 
+See [YYiki: Network science: books and review papers](http://yyahnwiki.appspot.com/Network_science#h_8dda338b31a986be25edda2fadf03582)
+
+# Etc.
+
+http://yyahnwiki.appspot.com/Network_science
+
