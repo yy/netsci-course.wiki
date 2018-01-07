@@ -6,6 +6,8 @@ There are roughly three types of projects (any combination of them also works).
 - Method-driven projects: Develop and implement a new metric or method!
 - Replication projects: replicate an existing paper. Replication is one of the best ways to learn research processes and also a good service to the research community, especially if you share your implementation.
 
+The expectation is that you will create, at the end of the semester, a good draft of a research paper, that can be potentially developed into a publishable paper.
+
 Discuss your crazy ideas with us!
 
 Also, it happened before that an actual paper came out as a result of a class project, and it certainly can happen in the future. :) Here are some papers that had been started in this class:
@@ -16,13 +18,13 @@ Also, it happened before that an actual paper came out as a result of a class pr
 
 # Deliverables
 
-## Proposal (by 2/17)
+## Proposal (by 2/19)
 
 A one or two page document with: 
 
 - Title
 - Team members (authors)
-- Abstract: a brief summary of what your project is about
+- Abstract: a brief summary of what your project is about.
 - Introduction: why your project is important or interesting? why should we care? What has been done? What are your questions and hypotheses? 
 - Data or methods: what are the candidate datasets or methods?
 - References
