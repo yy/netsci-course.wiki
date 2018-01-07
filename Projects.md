@@ -18,7 +18,7 @@ Also, it happened before that an actual paper came out as a result of a class pr
 
 # Deliverables
 
-## Proposal (by 2/19)
+## Proposal (by 2/12)
 
 A one or two page document with: 
 
