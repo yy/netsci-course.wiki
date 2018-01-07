@@ -35,7 +35,7 @@ A one or two page document with:
 Create a 5-minute video that effectively explains your proposal (be creative!). Convince viewers why it is interesting or important, and why it is feasible. Upload it on YouTube (you can set up as "unlisted" or "public") and share it on both Canvas and Slack. 
 -->
 
-## Final presentation (4/26)
+## Final presentation (4/24)
 
 Create a 10-minute video that effectively show your results. Of course start from why it is an interesting problem to solve and overview existing work too. 
 
