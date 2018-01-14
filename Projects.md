@@ -16,9 +16,9 @@ Also, it happened before that an actual paper came out as a result of a class pr
 - L. Weng, F. Menczer, and Y.-Y. Ahn, Predicting Successful Memes using Network and Community Structure, ICWSM’14 - http://yongyeol.com/2014/03/26/paper-successful-memes.html
 - L. Weng, F. Menczer, and Y.-Y. Ahn, Virality Prediction and Community Structure in Social Networks, Scientific Reports 3, 2522 (2013) - http://yongyeol.com/2013/08/28/paper-virality-prediction.html
 
-# Deliverables
+# Deliverables (check Canvas for the due dates)
 
-## Proposal (by 2/12)
+## Proposal
 
 A one or two page document with: 
 
@@ -30,16 +30,16 @@ A one or two page document with:
 - References
 
 <!---
-## Proposal presentation (2/24)
+## Proposal presentation 
 
 Create a 5-minute video that effectively explains your proposal (be creative!). Convince viewers why it is interesting or important, and why it is feasible. Upload it on YouTube (you can set up as "unlisted" or "public") and share it on both Canvas and Slack. 
 -->
 
-## Final presentation (4/24)
+## Final presentation 
 
 Create a 10-minute video that effectively show your results. Of course start from why it is an interesting problem to solve and overview existing work too. 
 
-## Final paper (5/1)
+## Final paper
 
 A good structure: 
 
