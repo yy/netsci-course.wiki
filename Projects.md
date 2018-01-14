@@ -1,3 +1,5 @@
+You can create a small team of 2-3 people or work alone. Note that, if you are enrolled in an online course, a team project may have quite a bit of difficulties regarding scheduling and coordination. 
+
 # Types of projects
 
 There are roughly three types of projects (any combination of them also works).
