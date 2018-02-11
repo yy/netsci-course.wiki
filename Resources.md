@@ -14,3 +14,4 @@ See [YYiki: Network science: books and review papers](http://yyahnwiki.appspot.c
 
 http://yyahnwiki.appspot.com/Network_science
 
+https://github.com/yy/netsci-course/wiki/How-to-install-Gephi-on-Microsoft-Windows-with-Oracle-Java-9
