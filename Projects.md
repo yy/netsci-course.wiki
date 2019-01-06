@@ -1,6 +1,6 @@
 You can create a small team of 2-3 people or work alone. Note that, if you are enrolled in an online course, a team project may have quite a bit of difficulties regarding scheduling and coordination.
 
-I don't expect to be a co-author of your project paper (if it's developed into a publication) based on my input through the class, although I can discuss about it. 
+_I don't expect to automatically be a co-author of your project paper (if it's developed into a publication) based on my input through the class_, although I will be happy to discuss. 
 
 If your project is something that you have been doing before the class, you should also clarify which part was already there and what's your contribution through the semester.   
 
