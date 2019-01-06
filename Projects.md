@@ -43,7 +43,7 @@ Create a 5-minute video that effectively explains your proposal (be creative!). 
 
 ## Final presentation 
 
-Create a 10-minute video that effectively show your results. Of course start from why it is an interesting problem to solve and overview existing work too. 
+Perform a 10-minute presentation (a YouTube video for online students). It should contain: motivation, related work and background, methods, results, and discussion. 
 
 ## Final paper
 
