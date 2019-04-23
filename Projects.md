@@ -45,6 +45,8 @@ Create a 5-minute video that effectively explains your proposal (be creative!). 
 
 Perform a 10-minute presentation (a YouTube video for online students). It should contain: motivation, related work and background, methods, results, and discussion. 
 
+See [[Presentation recording]] for recording howtos. 
+
 ## Final paper
 
 A good structure: 
