@@ -1,8 +1,8 @@
 You can create a small team of 2-3 people or work alone. 
 
-_I don't expect to automatically be a co-author of your project paper (if it's developed into a publication) based on my input through the class_, although I will be happy to discuss. 
+_I don't expect to automatically be a co-author of your project paper (if it's developed into a publication) based on my input through the class_, although I will be happy to discuss it. 
 
-If your project is something that you have been doing before the class, you should also clarify which part was already there and what's your contribution through the semester.   
+If your project is something that you have been doing before the class, you should also clarify which part was already there and what is your contribution during the semester.   
 
 # Types of projects
 
@@ -18,7 +18,7 @@ Discuss your crazy ideas with us!
 
 Also, it happened before that an actual paper came out as a result of a class project, and it certainly can happen in the future. :) Here are some papers that had been started in this class:
 
-- A. Seal, Y.-Y. Ahn, and D. J. Wild, Optimizing drug-target interaction prediction based on random walk on heterogeneous networks, Journal of Cheminformatics 7, 40 (2015) - http://yongyeol.com/2015/09/04/paper-drug-target.html
+- A. Seal, Y.-Y. Ahn, and D. J. Wild, Optimizing drug-target interaction prediction based on random walks on heterogeneous networks, Journal of Cheminformatics 7, 40 (2015) - http://yongyeol.com/2015/09/04/paper-drug-target.html
 - L. Weng, F. Menczer, and Y.-Y. Ahn, Predicting Successful Memes using Network and Community Structure, ICWSM’14 - http://yongyeol.com/2014/03/26/paper-successful-memes.html
 - L. Weng, F. Menczer, and Y.-Y. Ahn, Virality Prediction and Community Structure in Social Networks, Scientific Reports 3, 2522 (2013) - http://yongyeol.com/2013/08/28/paper-virality-prediction.html
 
@@ -26,7 +26,7 @@ Also, it happened before that an actual paper came out as a result of a class pr
 
 ## Proposal
 
-A one or two page document with: 
+A one- or two-page document with: 
 
 - Title
 - Team members (authors)
