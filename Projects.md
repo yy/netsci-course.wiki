@@ -43,7 +43,7 @@ Create a 5-minute video that effectively explains your proposal (be creative!). 
 
 ## Final presentation 
 
-Perform a 10-minute presentation (a YouTube video for online students). It should contain: motivation, related work and background, methods, results, and discussion. 
+Record a 10-minute video and upload on YouTube (you can either publish it or make it unlisted). In the residential section, presentations will be played without sound while you present in front of it. In the online section, the playlist that contains all presentations will be shared with the class.
 
 See [[Presentation recording]] for recording howtos. 
 
