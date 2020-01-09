@@ -1,4 +1,4 @@
-You can create a small team of 2-3 people or work alone. Note that, if you are enrolled in an online course, a team project may have quite a bit of difficulties regarding scheduling and coordination.
+You can create a small team of 2-3 people or work alone. 
 
 _I don't expect to automatically be a co-author of your project paper (if it's developed into a publication) based on my input through the class_, although I will be happy to discuss. 
 
