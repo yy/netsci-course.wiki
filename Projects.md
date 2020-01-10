@@ -4,6 +4,10 @@ _I don't expect to automatically be a co-author of your project paper (if it's d
 
 If your project is something that you have been doing before the class, you should also clarify which part was already there and what is your contribution during the semester.   
 
+# Some project ideas
+
+- [[Project ideas]]
+
 # Types of projects
 
 There are roughly three types of projects (any combination of them also works).
