@@ -6,7 +6,7 @@ If your project is something that you have been doing before the class, you shou
 
 # Some project ideas
 
-- [[Project ideas]]
+- [[Potential project ideas]]
 
 # Types of projects
 
