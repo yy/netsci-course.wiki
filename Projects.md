@@ -30,7 +30,7 @@ Also, it happened before that an actual paper came out as a result of a class pr
 
 ## Proposal
 
-A one- or two-page document with: 
+A two to four page document with: 
 
 - Title
 - Team members (authors)
