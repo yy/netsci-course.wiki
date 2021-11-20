@@ -20,12 +20,12 @@ The expectation is that you will create, at the end of the semester, a good draf
 
 Discuss your crazy ideas with us!
 
-Also, it happened before that an actual paper came out as a result of a class project, and it certainly can happen in the future. :) Here are some papers that had been started in this class:
+Also, it happened before that an actual paper came out as a result of a class project, and it certainly can happen in the future. :) Here is a selected list of papers that had been started in this class:
 
+- L. Miao, D. Murray, et al., The latent structure of national scientific development, under review - http://yongyeol.com/2021/04/25/paper-nationalscience.html
 - A. Seal, Y.-Y. Ahn, and D. J. Wild, Optimizing drug-target interaction prediction based on random walks on heterogeneous networks, Journal of Cheminformatics 7, 40 (2015) - http://yongyeol.com/2015/09/04/paper-drug-target.html
 - L. Weng, F. Menczer, and Y.-Y. Ahn, Predicting Successful Memes using Network and Community Structure, ICWSM’14 - http://yongyeol.com/2014/03/26/paper-successful-memes.html
 - L. Weng, F. Menczer, and Y.-Y. Ahn, Virality Prediction and Community Structure in Social Networks, Scientific Reports 3, 2522 (2013) - http://yongyeol.com/2013/08/28/paper-virality-prediction.html
-- L. Miao, D. Murray, et al., The latent structure of national scientific development, under review - http://yongyeol.com/2021/04/25/paper-nationalscience.html
 
 # Deliverables (check Canvas for the due dates)
 
