@@ -37,15 +37,16 @@ A two to four page document with:
 - Title
 - Team members (authors)
 - Abstract: a brief summary of what your project is about.
-- Introduction: why your project is important or interesting? why should we care? What has been done? What are your questions and hypotheses? 
-- Data or methods: what are the candidate datasets or methods?
-- References
+- Introduction: why your project is important or interesting? why should we care? What has been done and what's missing? What's your contribution? 
+- The proposal: So what are you trying to do? What is your approach? Why is it feasible? What is your plan? Can you lay out concrete steps that you want to take? 
+- References and acknowledgements
 
-<!---
-## Proposal presentation 
+You also need to attach a team contract. 
 
-Create a 5-minute video that effectively explains your proposal (be creative!). Convince viewers why it is interesting or important, and why it is feasible. Upload it on YouTube (you can set up as "unlisted" or "public") and share it on both Canvas and Slack. 
--->
+### Rubric
+
+- The proposal contains all required elements (Title, team members, abstract, introduction, proposal, references and acknowledgment) as well as the team contract. 
+
 
 ## Final presentation 
 
