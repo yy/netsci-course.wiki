@@ -10,22 +10,23 @@ If your project is something that you have been doing before the class, you shou
 
 # Types of projects
 
-There are roughly three types of projects (any combination of them also works).
+There can be many different types of projects! Discuss your crazy ideas with us! Here are some common types (but don't get constrained by them):
 
-- Data-driven projects: Find or create an interesting network dataset and analyze it with available tools.
-- Method-driven projects: Develop and implement a new metric or method!
+- Hypothesis-driven projects: well, it's the usual "normal" science. You use network science to solve a substantive problems in social, biological, or any other complex systems. 
+- Data-driven descriptive projects: You find or create an interesting network dataset and analyze it with available tools and algorithms, to describe the properties of the network. 
+- Method-driven projects: Develop and implement a new network metric or method!  
 - Replication projects: replicate an existing paper. Replication is one of the best ways to learn research processes and also a good service to the research community, especially if you share your implementation.
+- Implementation projects: Many methods can't be used easily just because there is no open-source implementation of them. Why don't you implement an existing method and publish so that others can easily use it? 
 
-The expectation is that you will create, at the end of the semester, a good draft of a research paper, that can be potentially developed into a publishable paper, or working prototype of a product (e.g. software packages or methods). 
+The expectation is that you will create, at the end of the semester, a _mini_ research paper, that can be a seed for a future publication or working prototype of a research product (e.g. software packages or methods). 
 
-Discuss your crazy ideas with us!
+Multiple papers came out from this course! And it will certainly keep happening. :)  Here is a selected list of papers that came out of the course:
 
-Also, it happened before that an actual paper came out as a result of a class project, and it certainly can happen in the future. :) Here is a selected list of papers that had been started in this class:
-
-- L. Miao, D. Murray, et al., The latent structure of national scientific development, under review - http://yongyeol.com/2021/04/25/paper-nationalscience.html
-- A. Seal, Y.-Y. Ahn, and D. J. Wild, Optimizing drug-target interaction prediction based on random walks on heterogeneous networks, Journal of Cheminformatics 7, 40 (2015) - http://yongyeol.com/2015/09/04/paper-drug-target.html
-- L. Weng, F. Menczer, and Y.-Y. Ahn, Predicting Successful Memes using Network and Community Structure, ICWSM’14 - http://yongyeol.com/2014/03/26/paper-successful-memes.html
-- L. Weng, F. Menczer, and Y.-Y. Ahn, Virality Prediction and Community Structure in Social Networks, Scientific Reports 3, 2522 (2013) - http://yongyeol.com/2013/08/28/paper-virality-prediction.html
+- L. Miao, D. Murray, et al., The latent structure of national scientific development, _Nature Human Behaviour_ (in press) -  http://yongyeol.com/2021/04/25/paper-nationalscience.html
+- S. Kojaku, L. Hébert-Dufresne, E. Mones, S. Lehmann, and Yong-Yeol Ahn, The effectiveness of backward contact tracing in networks, _Nature Physcs_ 17, 652 (2021) - http://yongyeol.com/2021/02/25/paper-contacttracing.html
+- A. Seal, Y.-Y. Ahn, and D. J. Wild, Optimizing drug-target interaction prediction based on random walks on heterogeneous networks, _Journal of Cheminformatics_ 7, 40 (2015) - http://yongyeol.com/2015/09/04/paper-drug-target.html
+- L. Weng, F. Menczer, and Y.-Y. Ahn, Predicting Successful Memes using Network and Community Structure, _ICWSM’14_ - http://yongyeol.com/2014/03/26/paper-successful-memes.html
+- L. Weng, F. Menczer, and Y.-Y. Ahn, Virality Prediction and Community Structure in Social Networks, _Scientific Reports_ 3, 2522 (2013) - http://yongyeol.com/2013/08/28/paper-virality-prediction.html
 
 # Deliverables (check Canvas for the due dates)
 
