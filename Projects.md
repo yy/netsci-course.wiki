@@ -69,6 +69,8 @@ See [[Presentation recording]] for recording howtos.
 
 ## Final paper
 
+You should submit the final paper as well as self/team evaluations. 
+
 A good structure for a research-oriented paper would be: 
 
 - Abstract
@@ -83,4 +85,14 @@ A good structure for a research-oriented paper would be:
 
 The structure can differ depending on the objective of the project. For instance, if you are creating an open source package, check out papers in the [Journal of Open Source Software](http://joss.theoj.org)
 
+### Rubric
+
+The rubric items may be slightly different depending on the nature of the project. For instance, if it is about a method implementation, the rubric will be similar to https://joss.readthedocs.io/en/latest/review_criteria.html, paying more attention to the engineering and open source project side of it (e.g., how well it is tested, how well it is documented, etc.). 
+
+- (10pts) The paper contains all required elements (Title, team members, abstract, introduction, proposal, references and acknowledgment) as well as the self/team evaluations. 
+- (30pts) Introduction: The paper tackles an important/interesting problem and provides a well-written, convincing motivation and introduction that is robustly supported by the concrete data and literature. It also clearly explains what has been done and what is missing. 
+- (20pts) Methods: The paper clearly describes the methods employed by the project in sufficient details (enough to replicate what has been done). 
+- (30pts) Results: The paper executes the employed methods correctly and clearly presents the results (having negative or unanticipated results will not negatively affect the grade because it's outside of your control). 
+- (20pts) Discussion: The paper extensively identifies and discusses its limitations. The paper also discusses potential future directions. 
+- (10pts) The proposal properly cites all the materials that it is built on and acknowledge any materials, helps, and ideas from colleagues. 
 
