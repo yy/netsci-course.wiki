@@ -13,10 +13,10 @@ If your project is something that you have been doing before the class, you shou
 There can be many different types of projects! Discuss your crazy ideas with us! Here are some common types (but don't get constrained by them):
 
 - Hypothesis-driven projects: well, it's the usual "normal" science. You use network science to solve a substantive problems in social, biological, or any other complex systems. 
-- Data-driven descriptive projects: You find or create an interesting network dataset and analyze it with available tools and algorithms, to describe the properties of the network. 
+- Data-driven descriptive projects: You find or create an interesting network dataset and analyze it with available tools and algorithms, to describe the properties of the network. Note that there are journals that publish datasets, such as [Scientific Data](https://www.nature.com/sdata/) by Nature. 
 - Method-driven projects: Develop and implement a new network metric or method!  
 - Replication projects: replicate an existing paper. Replication is one of the best ways to learn research processes and also a good service to the research community, especially if you share your implementation.
-- Implementation projects: Many methods can't be used easily just because there is no open-source implementation of them. Why don't you implement an existing method and publish so that others can easily use it? 
+- Implementation projects: Many methods can't be used easily just because there is no open-source implementation of them. Why don't you implement an existing method and publish so that others can easily use it? Note that an open source package can be published in places like the [Journal of Open Source Software](http://joss.theoj.org).
 
 The expectation is that you will create, at the end of the semester, a _mini_ research paper, that can be a seed for a future publication or working prototype of a research product (e.g. software packages or methods). 
 
@@ -57,21 +57,30 @@ You also need to attach a separate team contract.
 
 ## Final presentation 
 
-Record a 10-minute video and upload on YouTube (you can either publish it or make it unlisted). In the residential section, presentations will be played without sound while you present in front of it. In the online section, the playlist that contains all presentations will be shared with the class.
+Record a 10-minute video and upload on YouTube (you can either publish it or make it unlisted). The format is up to you. Pack it with serious science but also make it interesting and fun! 
 
 See [[Presentation recording]] for recording howtos. 
 
+### Rubric
+
+- (30pts) The presentation video makes a very strong case why the project is worthwhile, interesting, and important.  
+- (30pts) The video explains really cool science!
+- (30pts) The production of the video and the delivery are excellent; it has a powerful narrative, attention to details, and good production quality. 
+
 ## Final paper
 
-A good structure: 
+A good structure for a research-oriented paper would be: 
 
 - Abstract
 - Introduction
-  - Motivation and review 
-  - Hypothesis, research questions, etc. 
+  - Motivation & Review of literature
+  - Objectives, Hypothesis, research questions, etc. 
 - Methods
 - Results
-- Discussion
-- Conclusion
+- Discussion & Conclusion
 - References
 - (Optional) Appendix
+
+The structure can differ depending on the objective of the project. For instance, if you are creating an open source package, check out papers in the [Journal of Open Source Software](http://joss.theoj.org)
+
+
