@@ -41,11 +41,18 @@ A two to four page document with:
 - The proposal: So what are you trying to do? What is your approach? Why is it feasible? What is your plan? Can you lay out concrete steps that you want to take? 
 - References and acknowledgements
 
-You also need to attach a team contract. 
+You also need to attach a separate team contract. 
 
 ### Rubric
 
-- The proposal contains all required elements (Title, team members, abstract, introduction, proposal, references and acknowledgment) as well as the team contract. 
+- (10pts) The proposal contains all required elements (Title, team members, abstract, introduction, proposal, references and acknowledgment) as well as the team contract. 
+- (30pts) The proposal tackles an important/interesting problem and provides a well-written, convincing motivation and introduction that is robustly supported by the concrete data and literature. It also clearly explains what has been done and what is missing. 
+- (30pts) The proposal clearly states potential approaches and provide good rationales for the chosen approaches. It also lays out concrete plans and milestones towards the objective. It identifies concrete datasets and methods in each step. 
+- (10pts) The proposal properly cites all the materials that it is built on and acknowledge any materials, helps, and ideas from colleagues. 
+
+### Examples
+
+- A method implementation project: the proposal identifies a method that showed a great potential in solving an important open question. It explains why the question is important and why the identified method has a good potential to address the question. It then reviews similar method implementations and what is missing out there. The proposal proposes a plan for the implementation (choice of language, major milestones, major tests and evaluations to implement, workflows, etc.) as well as the rationales for these choices. 
 
 
 ## Final presentation 
