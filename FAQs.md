@@ -1,9 +1,3 @@
-# Gephi
-
-## How to install Gephi? 
-
-See [[Gephi]]
-
 # Communication
 
 ## How to create a private chat with multiple people on Slack? 
@@ -48,3 +42,21 @@ Finally don’t summon & wait for the response. Just ask your question.
 - Don’t: “Hello professor? Can I ask a question?”: Of course you can ask a question! Skip all this and just ask! This will be ignored until you actually ask a question. If you would like to talk just request a quick meeting. 
 - Do: “Could you clarify the following quiz question: blah blah ...”
 
+# Assignments
+
+## How to download the assignment (Jupyter) notebook?
+
+1. Navigate to the `.ipynb` file on GitHub. Click the "raw" button at the top of the notebook content. 
+2. Go to "File" menu of the browser and select "Save as" (Depending on your browser, the menu item may be different). 
+
+or 
+
+1. Clone the repo to your computer. 
+2. Make sure to pull frequently all the changes, especially when the assignment is published. The assignments can be changed (usually minor changes) anytime before its publication. 
+
+
+# Gephi
+
+## How to install Gephi? 
+
+See [[Gephi]]
