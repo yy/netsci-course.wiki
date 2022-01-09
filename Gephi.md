@@ -1,4 +1,8 @@
-# How to install Gephi on Microsoft Windows with Oracle Java 9
+- https://gephi.org/users/install/
+
+# Troubleshooting
+
+## How to install Gephi on Microsoft Windows with Oracle Java 9
 
 Author: Xuan Wang
 
