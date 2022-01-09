@@ -6,6 +6,14 @@ See [[Gephi]]
 
 # Communication
 
+## How to create a private chat with multiple people on Slack? 
+
+1. Find "Direct messages" in the left sidebar. 
+2. Click the "+" button next to the direct messages (it shows up when you hover over "Direct messages") OR Click "All DMs" at the top of the left sidebar OR press the shortcut (⌘ + ⇧ + K for Mac app). 
+3. Type in the usernames of the people you want to include. Keep adding new people. 
+
+Note that, in a direct message that includes A, B, and C, even if you mention D, D will not see the mention because D is not included in the direct message. 
+
 ## How ask a question effectively to get my answers quickly?
 
 ### Where should I ask my question?
@@ -40,10 +48,3 @@ Finally don’t summon & wait for the response. Just ask your question.
 - Don’t: “Hello professor? Can I ask a question?”: Of course you can ask a question! Skip all this and just ask! This will be ignored until you actually ask a question. If you would like to talk just request a quick meeting. 
 - Do: “Could you clarify the following quiz question: blah blah ...”
 
-## How to create a private chat with multiple people on Slack? 
-
-1. Find "Direct messages" in the left sidebar. 
-2. Click the "+" button next to the direct messages (it shows up when you hover over "Direct messages") OR Click "All DMs" at the top of the left sidebar OR press the shortcut (⌘ + ⇧ + K for Mac app). 
-3. Type in the usernames of the people you want to include. Keep adding new people. 
-
-Note that, in a direct message that includes A, B, and C, even if you mention D, D will not see the mention because D is not included in the direct message. 
