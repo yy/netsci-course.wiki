@@ -10,3 +10,15 @@ See [YYiki: Network datasets](https://yyiki.org/wiki/Network%20datasets/) and [Y
 
 See [YYiki: Network analysis libraries](https://yyiki.org/wiki/Network%20analysis%20libraries/) and [YYiki: Graph visualization](https://yyiki.org/wiki/Graph%20visualization/)
 
+# Linear algebra
+
+Here are some recommended resource for brushing up your linear algebra. 
+
+- [3B1B: Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) - this is an excellent video series by 3B1B. If your linear algebra background is weak, this is a highly recommend series to watch. Bookmark and catch up during the early part of the semester!
+
+# Neural networks
+
+- [3B1B: Neural Networks](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) - Another excellent video series by 3B1B. 
+
+
+ We will keep updating more reading material and videos as we go along.
