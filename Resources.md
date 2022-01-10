@@ -15,6 +15,7 @@ See [YYiki: Network analysis libraries](https://yyiki.org/wiki/Network%20analysi
 Here are some recommended resource for brushing up your linear algebra. 
 
 - [3B1B: Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) - this is an excellent video series by 3B1B. If your linear algebra background is weak, this is a highly recommend series to watch. Bookmark and catch up during the early part of the semester!
+- [The Matrix Cookbook](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf) - a nice reference (cheatsheet) for linear algebra
 
 # Neural networks
 
