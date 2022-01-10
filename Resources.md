@@ -19,6 +19,3 @@ Here are some recommended resource for brushing up your linear algebra.
 # Neural networks
 
 - [3B1B: Neural Networks](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) - Another excellent video series by 3B1B. 
-
-
- We will keep updating more reading material and videos as we go along.
