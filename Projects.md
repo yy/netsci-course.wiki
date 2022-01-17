@@ -64,7 +64,7 @@ See [[Presentation recording]] for recording howtos.
 ### Rubric
 
 - (30pts) The presentation video makes a very strong case of why the project is worthwhile, interesting, and important.  
-- (30pts) The video explains really cool science!
+- (40pts) The video explains really cool science!
 - (30pts) The production of the video and the delivery are excellent; it has a powerful narrative, attention to detail, and good production quality. 
 
 ## Final paper
