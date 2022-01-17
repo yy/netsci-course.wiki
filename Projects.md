@@ -16,7 +16,7 @@ There can be many different types of projects! Discuss your crazy ideas with us!
 - Data-driven descriptive projects: You find or create an interesting network dataset and analyze it with available tools and algorithms, to describe the properties of the network. Note that there are journals that publish datasets, such as [Scientific Data](https://www.nature.com/sdata/) by Nature. 
 - Method-driven projects: Develop and implement a new network metric or method!  
 - Replication projects: replicate an existing paper. Replication is one of the best ways to learn research processes and also a good service to the research community, especially if you share your implementation.
-- Implementation projects: Many methods can't be used easily just because there is no open-source implementation of them. Why don't you implement an existing method and publish so that others can easily use it? Note that an open source package can be published in places like the [Journal of Open Source Software](http://joss.theoj.org).
+- Implementation projects: Many methods can't be used easily just because there is no open-source implementation of them. Why don't you implement an existing method and publish it so that others can easily use it? Note that an open-source package can be published in places like the [Journal of Open Source Software](http://joss.theoj.org).
 
 The expectation is that you will create, at the end of the semester, a _mini_ research paper, that can be a seed for a future publication or working prototype of a research product (e.g. software packages or methods). 
 
@@ -32,27 +32,27 @@ Multiple papers came out from this course! And it will certainly keep happening.
 
 ## Proposal
 
-A two to four page document with: 
+A two to four-page document with: 
 
 - Title
 - Team members (authors)
 - Abstract: a brief summary of what your project is about.
 - Introduction: why your project is important or interesting? why should we care? What has been done and what's missing? What's your contribution? 
 - The proposal: So what are you trying to do? What is your approach? Why is it feasible? What is your plan? Can you lay out concrete steps that you want to take? 
-- References and acknowledgements
+- References and acknowledgments
 
 You also need to attach a separate team contract. 
 
 ### Rubric
 
-- (10pts) The proposal contains all required elements (Title, team members, abstract, introduction, proposal, references and acknowledgment) as well as the team contract. 
+- (10pts) The proposal contains all required elements (Title, team members, abstract, introduction, proposal, references, and acknowledgment) as well as the team contract. 
 - (30pts) The proposal tackles an important/interesting problem and provides a well-written, convincing motivation and introduction that is robustly supported by the concrete data and literature. It also clearly explains what has been done and what is missing. 
-- (30pts) The proposal clearly states potential approaches and provide good rationales for the chosen approaches. It also lays out concrete plans and milestones towards the objective. It identifies concrete datasets and methods in each step. 
-- (10pts) The proposal properly cites all the materials that it is built on and acknowledge any materials, helps, and ideas from colleagues. 
+- (30pts) The proposal clearly states potential approaches and provides good rationales for the chosen approaches. It also lays out concrete plans and milestones towards the objective. It identifies concrete datasets and methods in each step. 
+- (10pts) The proposal properly cites all the materials that it is built on and acknowledges any materials, helps, and ideas from colleagues. 
 
 ### Examples
 
-- A method implementation project: the proposal identifies a method that showed a great potential in solving an important open question. It explains why the question is important and why the identified method has a good potential to address the question. It then reviews similar method implementations and what is missing out there. The proposal proposes a plan for the implementation (choice of language, major milestones, major tests and evaluations to implement, workflows, etc.) as well as the rationales for these choices. 
+- A method implementation project: the proposal identifies a method that showed great potential in solving an important open question. It explains why the question is important and why the identified method has a good potential to address the question. It then reviews similar method implementations and what is missing out there. The proposal proposes a plan for the implementation (choice of language, major milestones, major tests and evaluations to implement, workflows, etc.) as well as the rationales for these choices. 
 
 
 ## Final presentation 
@@ -63,9 +63,9 @@ See [[Presentation recording]] for recording howtos.
 
 ### Rubric
 
-- (30pts) The presentation video makes a very strong case why the project is worthwhile, interesting, and important.  
+- (30pts) The presentation video makes a very strong case of why the project is worthwhile, interesting, and important.  
 - (30pts) The video explains really cool science!
-- (30pts) The production of the video and the delivery are excellent; it has a powerful narrative, attention to details, and good production quality. 
+- (30pts) The production of the video and the delivery are excellent; it has a powerful narrative, attention to detail, and good production quality. 
 
 ## Final paper
 
@@ -76,23 +76,23 @@ A good structure for a research-oriented paper would be:
 - Abstract
 - Introduction
   - Motivation & Review of literature
-  - Objectives, Hypothesis, research questions, etc. 
+  - Objectives, Hypotheses, research questions, etc. 
 - Methods
 - Results
 - Discussion & Conclusion
 - References
 - (Optional) Appendix
 
-The structure can differ depending on the objective of the project. For instance, if you are creating an open source package, check out papers in the [Journal of Open Source Software](http://joss.theoj.org)
+The structure can differ depending on the objective of the project. For instance, if you are creating an open-source package, check out papers in the [Journal of Open Source Software](http://joss.theoj.org)
 
 ### Rubric
 
 The rubric items may be slightly different depending on the nature of the project. For instance, if it is about a method implementation, the rubric will be similar to https://joss.readthedocs.io/en/latest/review_criteria.html, paying more attention to the engineering and open source project side of it (e.g., how well it is tested, how well it is documented, etc.). 
 
-- (10pts) The paper contains all required elements (Title, team members, abstract, introduction, proposal, references and acknowledgment) as well as the self/team evaluations. 
-- (30pts) Introduction: The paper tackles an important/interesting problem and provides a well-written, convincing motivation and introduction that is robustly supported by the concrete data and literature. It also clearly explains what has been done and what is missing. 
-- (20pts) Methods: The paper clearly describes the methods employed by the project in sufficient details (enough to replicate what has been done). 
-- (30pts) Results: The paper executes the employed methods correctly and clearly presents the results (having negative or unanticipated results will not negatively affect the grade because it's outside of your control). 
-- (20pts) Discussion: The paper extensively identifies and discusses its limitations. The paper also discusses potential future directions. 
-- (10pts) The proposal properly cites all the materials that it is built on and acknowledge any materials, helps, and ideas from colleagues. 
+- (10pts) The paper contains all required elements (Title, team members, abstract, introduction, proposal, references, and acknowledgment) as well as the self/team evaluations. 
+- (40pts) Introduction: The paper tackles an important/interesting problem and provides a well-written, convincing motivation and introduction that is robustly supported by the concrete data and literature. It also clearly explains what has been done and what is missing. 
+- (30pts) Methods: The paper clearly describes the methods employed by the project with sufficient details (enough to replicate what has been done). 
+- (40pts) Results: The paper executes the employed methods correctly and clearly presents the results (having negative or unanticipated results will not negatively affect the grade because it's outside of your control). 
+- (30pts) Discussion: The paper extensively identifies and discusses its limitations. The paper also discusses future directions. 
+- (10pts) The proposal properly cites all the materials that it is built on and acknowledges any materials, helps, and ideas from colleagues. 
 
