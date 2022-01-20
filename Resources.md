@@ -4,7 +4,10 @@
 
 # Datasets
 
-See [YYiki: Network datasets](https://yyiki.org/wiki/Network%20datasets/) and [YYiki: Public datasets](https://yyiki.org/wiki/Public%20datasets/). 
+- https://networks.skewed.de (Twitter: https://twitter.com/netzschleuder): This is a network database managed by Tiago Peixoto, who is the creator of the `graph-tool` library (a really good library for more serious network analysis compared with `networkx`).
+
+
+See also [YYiki: Network datasets](https://yyiki.org/wiki/Network%20datasets/) and [YYiki: Public datasets](https://yyiki.org/wiki/Public%20datasets/). 
 
 # Libraries and Softwares
 
