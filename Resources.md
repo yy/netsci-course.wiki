@@ -5,6 +5,7 @@
 # Datasets
 
 - https://networks.skewed.de (Twitter: https://twitter.com/netzschleuder): This is a network database managed by Tiago Peixoto, who is the creator of the `graph-tool` library (a really good library for more serious network analysis compared with `networkx`).
+- https://icon.colorado.edu/#!/: The Colorado Index of Complex Networks indexes a large number of network datasets out there. Managed by U. Colorado Boulder team led by Aaron Clauset. 
 
 
 See also [YYiki: Network datasets](https://yyiki.org/wiki/Network%20datasets/) and [YYiki: Public datasets](https://yyiki.org/wiki/Public%20datasets/). 
