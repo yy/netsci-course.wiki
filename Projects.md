@@ -32,7 +32,7 @@ Multiple papers came out from this course! And it will certainly keep happening.
 
 ## Proposal
 
-A two to four-page document with: 
+You will submit the written proposal and a team contract. The proposal will be a two to four-page document with: 
 
 - Title
 - Team members (authors)
@@ -41,7 +41,7 @@ A two to four-page document with:
 - The proposal: So what are you trying to do? What is your approach? Why is it feasible? What is your plan? Can you lay out concrete steps that you want to take? 
 - References and acknowledgments
 
-You also need to attach a separate team contract. 
+Check Canvas for the link to the template for the team contract. 
 
 ### Rubric
 
