@@ -4,20 +4,20 @@
 
 ## Troubleshooting
 
-### How to install Gephi on Microsoft Windows with Oracle Java 9
+### How to install Gephi on Microsoft Windows with Oracle Java 8 / 9
 
 Author: Xuan Wang
 
-Gephi can't find java by default on Windows with JDK 9. 
+Gephi can't find java by default on Windows with JDK 8 / 9. 
 I don't know whether others have encountered the same problem. So I am writing it down. Hope it is helpful for somebody. 
 
-First, you need to download and install Oracle Java. Latest is Java 9. 
+First, you need to download and install Oracle Java.
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 Note; You can install JRE or JDK. JRE needs 110MB space and JDK needs 610MB space. 
 
 Second, follow the link on homework page to download and install Gephi. 
 
-Third: Configure Gephi. Gephi by default can't find your JRE 9. 
+Third: Configure Gephi. Gephi by default can't find your JRE 8 / 9. 
 You need to edit "C:\Program Files\Gephi-0.9.2\etc\gephi.conf", add this line
 jdkhome="C:\Program Files\Java\jre-9.0.4"
 Change the path to your java installation path. You are good to go. 
