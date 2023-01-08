@@ -22,7 +22,7 @@ The expectation is that you will create, at the end of the semester, a _mini_ re
 
 Multiple papers came out from this course! And it will certainly keep happening. :)  Here is a selected list of papers that came out of the course:
 
-- L. Miao, D. Murray, et al., The latent structure of national scientific development, _Nature Human Behaviour_ (in press) -  http://yongyeol.com/2021/04/25/paper-nationalscience.html
+- L. Miao, D. Murray, et al., The latent structure of national scientific development, _Nature Human Behaviour_ **6**, 1206 (2022) -  http://yongyeol.com/2021/04/25/paper-nationalscience.html
 - S. Kojaku, L. Hébert-Dufresne, E. Mones, S. Lehmann, and Yong-Yeol Ahn, The effectiveness of backward contact tracing in networks, _Nature Physcs_ 17, 652 (2021) - http://yongyeol.com/2021/02/25/paper-contacttracing.html
 - A. Seal, Y.-Y. Ahn, and D. J. Wild, Optimizing drug-target interaction prediction based on random walks on heterogeneous networks, _Journal of Cheminformatics_ 7, 40 (2015) - http://yongyeol.com/2015/09/04/paper-drug-target.html
 - L. Weng, F. Menczer, and Y.-Y. Ahn, Predicting Successful Memes using Network and Community Structure, _ICWSM’14_ - http://yongyeol.com/2014/03/26/paper-successful-memes.html
