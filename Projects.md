@@ -67,6 +67,8 @@ See [[Presentation recording]] for recording howtos.
 - (40pts) The video explains really cool science!
 - (30pts) The production of the video and the delivery are excellent; it has a powerful narrative, attention to detail, and good production quality. 
 
+(Note: Students taking the residential version of the course do not need to submit a video recording if they give an in-person presentation.)
+
 ## Final paper
 
 You should submit the final paper as well as self/team evaluations. 
