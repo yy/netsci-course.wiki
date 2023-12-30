@@ -1,5 +1,6 @@
 # General 
 - https://yyiki.org/wiki/Network%20science/
+- Petter Holme's Networks of the day: https://petterhol.me/2023/11/02/networks-of-the-day/
 - [[FAQs]]
 
 # Datasets
