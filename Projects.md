@@ -1,29 +1,40 @@
 The final project is the culmination of what you learned in the course! 
 
-For your project, you will need to produce a public-facing (although making it public is not strictly required) video content, such as a YouTube video or a series of shorts (whatever you call it -- YouTube shorts, instagram reels, or TikTok videos), that explain some cool network science. Although it is ok to record a "normal" presentation as your final presentation, I would like to strongly encourage you to think more creatively! 
+For your project, you will need to produce a public-facing (although making it public is not strictly required) video content, such as a YouTube video or a series of shorts (whatever you call it -- YouTube shorts, instagram reels, or TikTok videos), that explain some cool network science. Although it is totally ok to record a "normal" presentation as your final presentation, I would like to strongly encourage you to think more creatively! 
 
-For instance, you can make a science explainer video about some of the cool network science topics that you learned just like other amazing explainer videos on YouTube (e.g., see [Veritasium](https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA), [Kurzgesagt](https://www.youtube.com/@kurzgesagt), [minutephysics](https://www.youtube.com/@MinutePhysics), [3B1B]( https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw/videos), etc.) or document the journey to learn and implement something (e.g., see [Sebastian Lague](https://www.youtube.com/@SebastianLague), [Jabrils](https://www.youtube.com/c/jabrils), [carykh](https://www.youtube.com/@carykh), [suckerpinch](https://www.youtube.com/@tom7) and so on).  
+For instance, you can make a science explainer video about some of the cool network science topics that you learned just like other amazing explainer videos on YouTube (e.g., see [Veritasium](https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA), [Kurzgesagt](https://www.youtube.com/@kurzgesagt), [minutephysics](https://www.youtube.com/@MinutePhysics), etc.). Maybe it's about interesting math (check out [3B1B](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw/videos)!). Maybe it's about digging into a really interesting network data to explain how the data came about and what could be learned from the data. Or maybe you want to document the journey to learn and implement something in network science (e.g., see [Sebastian Lague](https://www.youtube.com/@SebastianLague), [Jabrils](https://www.youtube.com/c/jabrils), [carykh](https://www.youtube.com/@carykh), [suckerpinch](https://www.youtube.com/@tom7) and so on).
+
+Whatever you make, try your best to add something new and unique, and your own perspectives and ways of understanding, rather than simply repeating something from books, papers, other videos, etc. Show how you really made the topic your own. 
+
+The video should be accompanied by a final paper that documents the details about the science presented in the video (a sort of written version of your video). If your project is largely a research project, you can think of the paper as a potentially publishable paper draft that presents your results. If your project is largely an implementation project, you can check out some papers in the [Journal of Open Source Software](https://joss.theoj.org). The format will depend on what you're making, but whatever you do, it will be important to communicate why anyone should care about what you are presenting. Also you can find the "standard" research paper format below. Please contact the instructor if you are unsure about how should you make your video/paper. 
+
+# Team 
+
+You can either create a small team (2-4 people) or work alone. It is ok to change the team and topic after your proposal if things are not turning out well. 
 
 
-You can create a small team of 2-3 people or work alone. 
+# Authorship
 
-If your project is eventually developed into a publication, I don't expect to automatically be a co-author of your project paper based on my input through the class. If you would like to develop your project into a publication, I will be happy to discuss it. 
+If your project is eventually developed into a publication, I don't expect to automatically be a co-author of your project paper based on my input through the class. If you would like to develop your project into a publication, I will be happy to discuss it but I'll assume that I'll not be a coauthor by default. 
 
-If your project is something that you have been doing before the class, you should also clarify which part was already there and what is your contribution during the semester.   
+If your project is something that you have been doing before the class or you are "using" your project across multiple courses, you should disclose that and clarify which part was done within the scope of this course. 
+
 
 # Some project ideas
 
 - [[Potential project ideas]]
+
 
 # Types of projects
 
 There can be many different types of projects! Discuss your crazy ideas with us! Here are some common types (but don't get constrained by them):
 
 - Hypothesis-driven projects: well, it's the usual "normal" science. You use network science to solve a substantive problems in social, biological, or any other complex systems. 
-- Data-driven descriptive projects: You find or create an interesting network dataset and analyze it with available tools and algorithms, to describe the properties of the network. Note that there are journals that publish datasets, such as [Scientific Data](https://www.nature.com/sdata/) by Nature. 
-- Method-driven projects: Develop and implement a new network metric or method!  
+- Data-driven projects: You find or create an interesting network dataset and analyze it with available tools and algorithms, to describe the properties of the network. Note that there are journals that publish datasets, such as [Scientific Data](https://www.nature.com/sdata/). 
+- Method-driven projects: Develop and/or implement a new network metric or method, and document the journey!  
 - Replication projects: replicate an existing paper. Replication is one of the best ways to learn research processes and also a good service to the research community, especially if you share your implementation.
 - Implementation projects: Many methods can't be used easily just because there is no open-source implementation of them. Why don't you implement an existing method and publish it so that others can easily use it? Note that an open-source package can be published in places like the [Journal of Open Source Software](http://joss.theoj.org).
+- Explainer video: identify a really interesting part of the course. Do a deep dive and make a cool explainer video. 
 
 The expectation is that you will create, at the end of the semester, a _mini_ research paper, that can be a seed for a future publication or working prototype of a research product (e.g. software packages or methods). 
 
