@@ -1,6 +1,6 @@
 You can create a small team of 2-3 people or work alone. 
 
-_I don't expect to automatically be a co-author of your project paper (if it's developed into a publication) based on my input through the class_, although I will be happy to discuss it. 
+If your project is eventually developed into a publication, I don't expect to automatically be a co-author of your project paper based on my input through the class. If you would like to develop your project into a publication, I will be happy to discuss it. 
 
 If your project is something that you have been doing before the class, you should also clarify which part was already there and what is your contribution during the semester.   
 
