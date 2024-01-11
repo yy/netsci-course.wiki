@@ -36,9 +36,13 @@ There can be many different types of projects! Discuss your crazy ideas with us!
 - Implementation projects: Many methods can't be used easily just because there is no open-source implementation of them. Why don't you implement an existing method and publish it so that others can easily use it? Note that an open-source package can be published in places like the [Journal of Open Source Software](http://joss.theoj.org).
 - Explainer video: identify a really interesting part of the course. Do a deep dive and make a cool explainer video. 
 
-The expectation is that you will create, at the end of the semester, a _mini_ research paper, that can be a seed for a future publication or working prototype of a research product (e.g. software packages or methods). 
+For research-oriented projects, the expectation is that you will create, at the end of the semester, a _mini_ research paper, that can be a seed for a future publication or working prototype of a research product (e.g. software packages or methods). 
 
-Multiple papers came out from this course! And it will certainly keep happening. :)  Here is a selected list of papers that came out of the course:
+For those that are more geared towards explainer, it will be all about how cool the content is and how well it gets delivered. 
+
+# Results from the past
+
+Regarding research Multiple papers came out from this course! And it will certainly keep happening. :)  Here is a selected list of papers that came out of the course:
 
 - L. Miao, D. Murray, et al., The latent structure of national scientific development, _Nature Human Behaviour_ **6**, 1206 (2022) -  http://yongyeol.com/2021/04/25/paper-nationalscience.html
 - S. Kojaku, L. Hébert-Dufresne, E. Mones, S. Lehmann, and Yong-Yeol Ahn, The effectiveness of backward contact tracing in networks, _Nature Physcs_ 17, 652 (2021) - http://yongyeol.com/2021/02/25/paper-contacttracing.html
@@ -53,9 +57,9 @@ Multiple papers came out from this course! And it will certainly keep happening.
 You will submit the written proposal and a team contract. The proposal will be a two to four-page document with: 
 
 - Title
-- Team members (authors)
+- Team members 
 - Abstract: a brief summary of what your project is about.
-- Introduction: why your project is important or interesting? why should we care? What has been done and what's missing? What's your contribution? 
+- Introduction: why your project is important or interesting? Why should we care? What's your unique angle? 
 - The proposal: So what are you trying to do? What is your approach? Why is it feasible? What is your plan? Can you lay out concrete steps that you want to take? 
 - References and acknowledgments
 
