@@ -76,6 +76,9 @@ Check Canvas for the link to the template for the team contract.
 
 - A method implementation project: the proposal identifies a method that showed great potential in solving an important open question. It explains why the question is important and why the identified method has a good potential to address the question. It then reviews similar method implementations and what is missing out there. The proposal proposes a plan for the implementation (choice of language, major milestones, major tests and evaluations to implement, workflows, etc.) as well as the rationales for these choices. 
 
+## Project pitch
+
+Create a short video (1-2 minutes, think about TikTok posts) that explains why your project will be awesome. 
 
 ## Final presentation 
 
