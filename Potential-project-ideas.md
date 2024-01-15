@@ -6,8 +6,12 @@
 
 # Method-oriented 
 
-- Graph embedding: embedding of heterogeneous, evolving graphs
+- Graph embedding 
 
 # Software-oriented
 
 - Web-based link community detection/visualization tool 
+
+# Explainers
+
+- Network epidemiology and lessons from COVID-19 pandemic
