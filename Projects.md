@@ -79,17 +79,15 @@ Check Canvas for the link to the template for the team contract.
 
 ## Final presentation 
 
-Record a 10-minute video and upload on YouTube (you can either publish it or make it unlisted). The format is up to you. Pack it with serious science but also make it interesting and fun! 
+Record a video (or a series of shorts/reels) and upload on YouTube. You can use other social media platforms if you'd like to. You can either publish it or make it unlisted, but I'd encourage you to make a public video for more self-imposed pressure for quality. 😉 The format is up to you. Pack it with serious science and make it interesting and fun! 
 
-See [[Presentation recording]] for recording howtos. 
+See [[Presentation recording]] for some recording how-tos. 
 
 ### Rubric
 
-- (30pts) The presentation video makes a very strong case of why the project is worthwhile, interesting, and important.  
+- (30pts) The presentation video makes a very strong case of why it is worthwhile, interesting, and important.  
 - (40pts) The video explains really cool science!
-- (30pts) The production of the video and the delivery are excellent; it has a powerful narrative, attention to detail, and good production quality. 
-
-(Note: Students taking the residential version of the course do not need to submit a video recording if they give an in-person presentation.)
+- (30pts) The quality of production; it has a powerful narrative structure, attention to detail, and good production quality. 
 
 ## Final paper
 
@@ -107,11 +105,13 @@ A good structure for a research-oriented paper would be:
 - References
 - (Optional) Appendix
 
-The structure can differ depending on the objective of the project. For instance, if you are creating an open-source package, check out papers in the [Journal of Open Source Software](http://joss.theoj.org)
+The structure may diverge if your project is not a traditional research-oriented project. For instance, if you are creating an open-source package, you can think of papers in the [Journal of Open Source Software](http://joss.theoj.org) and focus more on creating a good documentation for the project. If you are unsure, consult with YY! 
 
 ### Rubric
 
 The rubric items may be slightly different depending on the nature of the project. For instance, if it is about a method implementation, the rubric will be similar to https://joss.readthedocs.io/en/latest/review_criteria.html, paying more attention to the engineering and open source project side of it (e.g., how well it is tested, how well it is documented, etc.). 
+
+If it is a scientific research, the following rubric will be applied. 
 
 - (10pts) The paper contains all required elements (Title, team members, abstract, introduction, proposal, references, and acknowledgment) as well as the self/team evaluations. 
 - (40pts) Introduction: The paper tackles an important/interesting problem and provides a well-written, convincing motivation and introduction that is robustly supported by the concrete data and literature. It also clearly explains what has been done and what is missing. 
